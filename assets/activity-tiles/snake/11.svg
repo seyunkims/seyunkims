@@ -1,0 +1,454 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 52 91">
+  <title>Blue calendar snake</title>
+  <view id="c44-r0" viewBox="0 0 13 13"/>
+  <g transform="translate(0 0)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="tail8" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head8" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c44-r1" viewBox="0 13 13 13"/>
+  <g transform="translate(0 13)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food97" x="0" y="1" width="10" height="10" rx="2" fill="#516ce2"/>
+    <rect class="tail97" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head97" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="8.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="8.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c44-r2" viewBox="0 26 13 13"/>
+  <g transform="translate(0 26)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food114" x="0" y="1" width="10" height="10" rx="2" fill="#243ca9"/>
+    <rect class="tail114" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head114" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c44-r3" viewBox="0 39 13 13"/>
+  <g transform="translate(0 39)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food203" x="0" y="1" width="10" height="10" rx="2" fill="#243ca9"/>
+    <rect class="tail203" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head203" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="8.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="8.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c44-r4" viewBox="0 52 13 13"/>
+  <g transform="translate(0 52)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="tail220" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head220" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c44-r5" viewBox="0 65 13 13"/>
+  <g transform="translate(0 65)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food309" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
+    <rect class="tail309" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head309" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="8.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="8.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c44-r6" viewBox="0 78 13 13"/>
+  <g transform="translate(0 78)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="tail326" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head326" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c45-r0" viewBox="13 0 13 13"/>
+  <g transform="translate(13 0)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food7" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
+    <rect class="tail7" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head7" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c45-r1" viewBox="13 13 13 13"/>
+  <g transform="translate(13 13)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food98" x="0" y="1" width="10" height="10" rx="2" fill="#94a9fa"/>
+    <rect class="tail98" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head98" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="8.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="8.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c45-r2" viewBox="13 26 13 13"/>
+  <g transform="translate(13 26)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food113" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
+    <rect class="tail113" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head113" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c45-r3" viewBox="13 39 13 13"/>
+  <g transform="translate(13 39)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food204" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
+    <rect class="tail204" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head204" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="8.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="8.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c45-r4" viewBox="13 52 13 13"/>
+  <g transform="translate(13 52)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="tail219" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head219" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c45-r5" viewBox="13 65 13 13"/>
+  <g transform="translate(13 65)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food310" x="0" y="1" width="10" height="10" rx="2" fill="#516ce2"/>
+    <rect class="tail310" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head310" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="8.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="8.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c45-r6" viewBox="13 78 13 13"/>
+  <g transform="translate(13 78)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="tail325" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head325" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c46-r0" viewBox="26 0 13 13"/>
+  <g transform="translate(26 0)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="tail6" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head6" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c46-r1" viewBox="26 13 13 13"/>
+  <g transform="translate(26 13)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food99" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
+    <rect class="tail99" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head99" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="8.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="8.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c46-r2" viewBox="26 26 13 13"/>
+  <g transform="translate(26 26)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food112" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
+    <rect class="tail112" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head112" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c46-r3" viewBox="26 39 13 13"/>
+  <g transform="translate(26 39)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food205" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
+    <rect class="tail205" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head205" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="8.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="8.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c46-r4" viewBox="26 52 13 13"/>
+  <g transform="translate(26 52)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food218" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
+    <rect class="tail218" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head218" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c46-r5" viewBox="26 65 13 13"/>
+  <g transform="translate(26 65)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food311" x="0" y="1" width="10" height="10" rx="2" fill="#94a9fa"/>
+    <rect class="tail311" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head311" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="8.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="8.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c46-r6" viewBox="26 78 13 13"/>
+  <g transform="translate(26 78)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="tail324" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head324" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c47-r0" viewBox="39 0 13 13"/>
+  <g transform="translate(39 0)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="tail5" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head5" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c47-r1" viewBox="39 13 13 13"/>
+  <g transform="translate(39 13)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food100" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
+    <rect class="tail100" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head100" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="8.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="8.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c47-r2" viewBox="39 26 13 13"/>
+  <g transform="translate(39 26)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food111" x="0" y="1" width="10" height="10" rx="2" fill="#94a9fa"/>
+    <rect class="tail111" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head111" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c47-r3" viewBox="39 39 13 13"/>
+  <g transform="translate(39 39)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food206" x="0" y="1" width="10" height="10" rx="2" fill="#94a9fa"/>
+    <rect class="tail206" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head206" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="8.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="8.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c47-r4" viewBox="39 52 13 13"/>
+  <g transform="translate(39 52)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food217" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
+    <rect class="tail217" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head217" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c47-r5" viewBox="39 65 13 13"/>
+  <g transform="translate(39 65)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="food312" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
+    <rect class="tail312" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head312" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="8.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="8.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <view id="c47-r6" viewBox="39 78 13 13"/>
+  <g transform="translate(39 78)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
+    <rect class="tail323" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
+    <g class="head323" opacity="0">
+      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
+      <circle cx="3.5" cy="4" r="1.25" fill="#f4f8ff"/>
+      <circle cx="3.5" cy="8" r="1.25" fill="#f4f8ff"/>
+    </g>
+  </g>
+  <style>@media(prefers-reduced-motion:no-preference){
+.head8{animation:head8 24.830s step-end infinite}
+@keyframes head8{0%,4.7926%{opacity:0}4.5509%{opacity:1}}
+.tail8{animation:tail8 24.830s step-end infinite}
+@keyframes tail8{0%,6.2424%{opacity:0}4.7926%{opacity:1}}
+.head97{animation:head97 24.830s step-end infinite}
+@keyframes head97{0%,26.2988%{opacity:0}26.0572%{opacity:1}}
+.tail97{animation:tail97 24.830s step-end infinite}
+@keyframes tail97{0%,27.7487%{opacity:0}26.2988%{opacity:1}}
+.food97{animation:food97 24.830s step-end infinite}
+@keyframes food97{0%,100%{opacity:1}26.0572%{opacity:0}}
+.head114{animation:head114 24.830s step-end infinite}
+@keyframes head114{0%,30.4068%{opacity:0}30.1651%{opacity:1}}
+.tail114{animation:tail114 24.830s step-end infinite}
+@keyframes tail114{0%,31.8566%{opacity:0}30.4068%{opacity:1}}
+.food114{animation:food114 24.830s step-end infinite}
+@keyframes food114{0%,100%{opacity:1}30.1651%{opacity:0}}
+.head203{animation:head203 24.830s step-end infinite}
+@keyframes head203{0%,51.9130%{opacity:0}51.6714%{opacity:1}}
+.tail203{animation:tail203 24.830s step-end infinite}
+@keyframes tail203{0%,53.3629%{opacity:0}51.9130%{opacity:1}}
+.food203{animation:food203 24.830s step-end infinite}
+@keyframes food203{0%,100%{opacity:1}51.6714%{opacity:0}}
+.head220{animation:head220 24.830s step-end infinite}
+@keyframes head220{0%,56.0209%{opacity:0}55.7793%{opacity:1}}
+.tail220{animation:tail220 24.830s step-end infinite}
+@keyframes tail220{0%,57.4708%{opacity:0}56.0209%{opacity:1}}
+.head309{animation:head309 24.830s step-end infinite}
+@keyframes head309{0%,77.5272%{opacity:0}77.2855%{opacity:1}}
+.tail309{animation:tail309 24.830s step-end infinite}
+@keyframes tail309{0%,78.9770%{opacity:0}77.5272%{opacity:1}}
+.food309{animation:food309 24.830s step-end infinite}
+@keyframes food309{0%,100%{opacity:1}77.2855%{opacity:0}}
+.head326{animation:head326 24.830s step-end infinite}
+@keyframes head326{0%,81.6351%{opacity:0}81.3935%{opacity:1}}
+.tail326{animation:tail326 24.830s step-end infinite}
+@keyframes tail326{0%,83.0850%{opacity:0}81.6351%{opacity:1}}
+.head7{animation:head7 24.830s step-end infinite}
+@keyframes head7{0%,4.5509%{opacity:0}4.3093%{opacity:1}}
+.tail7{animation:tail7 24.830s step-end infinite}
+@keyframes tail7{0%,6.0008%{opacity:0}4.5509%{opacity:1}}
+.food7{animation:food7 24.830s step-end infinite}
+@keyframes food7{0%,100%{opacity:1}4.3093%{opacity:0}}
+.head98{animation:head98 24.830s step-end infinite}
+@keyframes head98{0%,26.5405%{opacity:0}26.2988%{opacity:1}}
+.tail98{animation:tail98 24.830s step-end infinite}
+@keyframes tail98{0%,27.9903%{opacity:0}26.5405%{opacity:1}}
+.food98{animation:food98 24.830s step-end infinite}
+@keyframes food98{0%,100%{opacity:1}26.2988%{opacity:0}}
+.head113{animation:head113 24.830s step-end infinite}
+@keyframes head113{0%,30.1651%{opacity:0}29.9235%{opacity:1}}
+.tail113{animation:tail113 24.830s step-end infinite}
+@keyframes tail113{0%,31.6150%{opacity:0}30.1651%{opacity:1}}
+.food113{animation:food113 24.830s step-end infinite}
+@keyframes food113{0%,100%{opacity:1}29.9235%{opacity:0}}
+.head204{animation:head204 24.830s step-end infinite}
+@keyframes head204{0%,52.1547%{opacity:0}51.9130%{opacity:1}}
+.tail204{animation:tail204 24.830s step-end infinite}
+@keyframes tail204{0%,53.6045%{opacity:0}52.1547%{opacity:1}}
+.food204{animation:food204 24.830s step-end infinite}
+@keyframes food204{0%,100%{opacity:1}51.9130%{opacity:0}}
+.head219{animation:head219 24.830s step-end infinite}
+@keyframes head219{0%,55.7793%{opacity:0}55.5377%{opacity:1}}
+.tail219{animation:tail219 24.830s step-end infinite}
+@keyframes tail219{0%,57.2292%{opacity:0}55.7793%{opacity:1}}
+.head310{animation:head310 24.830s step-end infinite}
+@keyframes head310{0%,77.7688%{opacity:0}77.5272%{opacity:1}}
+.tail310{animation:tail310 24.830s step-end infinite}
+@keyframes tail310{0%,79.2187%{opacity:0}77.7688%{opacity:1}}
+.food310{animation:food310 24.830s step-end infinite}
+@keyframes food310{0%,100%{opacity:1}77.5272%{opacity:0}}
+.head325{animation:head325 24.830s step-end infinite}
+@keyframes head325{0%,81.3935%{opacity:0}81.1518%{opacity:1}}
+.tail325{animation:tail325 24.830s step-end infinite}
+@keyframes tail325{0%,82.8433%{opacity:0}81.3935%{opacity:1}}
+.head6{animation:head6 24.830s step-end infinite}
+@keyframes head6{0%,4.3093%{opacity:0}4.0677%{opacity:1}}
+.tail6{animation:tail6 24.830s step-end infinite}
+@keyframes tail6{0%,5.7592%{opacity:0}4.3093%{opacity:1}}
+.head99{animation:head99 24.830s step-end infinite}
+@keyframes head99{0%,26.7821%{opacity:0}26.5405%{opacity:1}}
+.tail99{animation:tail99 24.830s step-end infinite}
+@keyframes tail99{0%,28.2320%{opacity:0}26.7821%{opacity:1}}
+.food99{animation:food99 24.830s step-end infinite}
+@keyframes food99{0%,100%{opacity:1}26.5405%{opacity:0}}
+.head112{animation:head112 24.830s step-end infinite}
+@keyframes head112{0%,29.9235%{opacity:0}29.6818%{opacity:1}}
+.tail112{animation:tail112 24.830s step-end infinite}
+@keyframes tail112{0%,31.3733%{opacity:0}29.9235%{opacity:1}}
+.food112{animation:food112 24.830s step-end infinite}
+@keyframes food112{0%,100%{opacity:1}29.6818%{opacity:0}}
+.head205{animation:head205 24.830s step-end infinite}
+@keyframes head205{0%,52.3963%{opacity:0}52.1547%{opacity:1}}
+.tail205{animation:tail205 24.830s step-end infinite}
+@keyframes tail205{0%,53.8462%{opacity:0}52.3963%{opacity:1}}
+.food205{animation:food205 24.830s step-end infinite}
+@keyframes food205{0%,100%{opacity:1}52.1547%{opacity:0}}
+.head218{animation:head218 24.830s step-end infinite}
+@keyframes head218{0%,55.5377%{opacity:0}55.2960%{opacity:1}}
+.tail218{animation:tail218 24.830s step-end infinite}
+@keyframes tail218{0%,56.9875%{opacity:0}55.5377%{opacity:1}}
+.food218{animation:food218 24.830s step-end infinite}
+@keyframes food218{0%,100%{opacity:1}55.2960%{opacity:0}}
+.head311{animation:head311 24.830s step-end infinite}
+@keyframes head311{0%,78.0105%{opacity:0}77.7688%{opacity:1}}
+.tail311{animation:tail311 24.830s step-end infinite}
+@keyframes tail311{0%,79.4603%{opacity:0}78.0105%{opacity:1}}
+.food311{animation:food311 24.830s step-end infinite}
+@keyframes food311{0%,100%{opacity:1}77.7688%{opacity:0}}
+.head324{animation:head324 24.830s step-end infinite}
+@keyframes head324{0%,81.1518%{opacity:0}80.9102%{opacity:1}}
+.tail324{animation:tail324 24.830s step-end infinite}
+@keyframes tail324{0%,82.6017%{opacity:0}81.1518%{opacity:1}}
+.head5{animation:head5 24.830s step-end infinite}
+@keyframes head5{0%,4.0677%{opacity:0}3.8260%{opacity:1}}
+.tail5{animation:tail5 24.830s step-end infinite}
+@keyframes tail5{0%,5.5175%{opacity:0}4.0677%{opacity:1}}
+.head100{animation:head100 24.830s step-end infinite}
+@keyframes head100{0%,27.0238%{opacity:0}26.7821%{opacity:1}}
+.tail100{animation:tail100 24.830s step-end infinite}
+@keyframes tail100{0%,28.4736%{opacity:0}27.0238%{opacity:1}}
+.food100{animation:food100 24.830s step-end infinite}
+@keyframes food100{0%,100%{opacity:1}26.7821%{opacity:0}}
+.head111{animation:head111 24.830s step-end infinite}
+@keyframes head111{0%,29.6818%{opacity:0}29.4402%{opacity:1}}
+.tail111{animation:tail111 24.830s step-end infinite}
+@keyframes tail111{0%,31.1317%{opacity:0}29.6818%{opacity:1}}
+.food111{animation:food111 24.830s step-end infinite}
+@keyframes food111{0%,100%{opacity:1}29.4402%{opacity:0}}
+.head206{animation:head206 24.830s step-end infinite}
+@keyframes head206{0%,52.6379%{opacity:0}52.3963%{opacity:1}}
+.tail206{animation:tail206 24.830s step-end infinite}
+@keyframes tail206{0%,54.0878%{opacity:0}52.6379%{opacity:1}}
+.food206{animation:food206 24.830s step-end infinite}
+@keyframes food206{0%,100%{opacity:1}52.3963%{opacity:0}}
+.head217{animation:head217 24.830s step-end infinite}
+@keyframes head217{0%,55.2960%{opacity:0}55.0544%{opacity:1}}
+.tail217{animation:tail217 24.830s step-end infinite}
+@keyframes tail217{0%,56.7459%{opacity:0}55.2960%{opacity:1}}
+.food217{animation:food217 24.830s step-end infinite}
+@keyframes food217{0%,100%{opacity:1}55.0544%{opacity:0}}
+.head312{animation:head312 24.830s step-end infinite}
+@keyframes head312{0%,78.2521%{opacity:0}78.0105%{opacity:1}}
+.tail312{animation:tail312 24.830s step-end infinite}
+@keyframes tail312{0%,79.7020%{opacity:0}78.2521%{opacity:1}}
+.food312{animation:food312 24.830s step-end infinite}
+@keyframes food312{0%,100%{opacity:1}78.0105%{opacity:0}}
+.head323{animation:head323 24.830s step-end infinite}
+@keyframes head323{0%,80.9102%{opacity:0}80.6685%{opacity:1}}
+.tail323{animation:tail323 24.830s step-end infinite}
+@keyframes tail323{0%,82.3600%{opacity:0}80.9102%{opacity:1}}
+  }</style>
+</svg>

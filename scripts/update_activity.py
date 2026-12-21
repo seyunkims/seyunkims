@@ -27,7 +27,7 @@ TOTAL = re.compile(r"([\d,]+)\s+contributions?\s+in the last year", re.IGNORECAS
 DAY_COUNT = re.compile(r"^(No|[\d,]+)\s+contributions?\s+on\b", re.IGNORECASE)
 TILE_DIR = "assets/activity-tiles"
 WEEKDAY_LABELS = {1: "Mon", 3: "Wed", 5: "Fri"}
-WAVE_PHASES = 8
+SNAKE_COLUMNS_PER_IMAGE = 4
 
 
 class ContributionGrid(HTMLParser):
@@ -130,10 +130,79 @@ def render_calendar(days):
     return "\n".join((*lines, "</svg>", ""))
 
 
+def render_snake(days, sunday, columns):
+    """Draw a timed, seven-row route in small SVG sprites with a view per cell."""
+    sprite_dir = ROOT / TILE_DIR / "snake"
+    sprite_dir.mkdir(exist_ok=True)
+    step_seconds = 0.060
+    lead_seconds = 0.65
+    duration = lead_seconds + (columns * 7 + 7) * step_seconds + 1.5
+
+    def percent(step):
+        return f"{100 * (lead_seconds + step * step_seconds) / duration:.4f}%"
+
+    for start in range(0, columns, SNAKE_COLUMNS_PER_IMAGE):
+        length = min(columns - start, SNAKE_COLUMNS_PER_IMAGE)
+        markup = [
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 {13 * length} 91">',
+            '  <title>Blue calendar snake</title>',
+        ]
+        rules = []
+        for column in range(start, start + length):
+            for row in range(7):
+                date_at_cell = sunday + timedelta(days=7 * column + row)
+                level = days[date_at_cell][0] if date_at_cell in days else 0
+                x, y = 13 * (column - start), 13 * row
+                cell_id = f"c{column}-r{row}"
+                moving_left = row % 2 == 0
+                offset = columns - 1 - column if moving_left else column
+                step = row * columns + offset
+                arrival, tail_start, tail_end = percent(step), percent(step + 1), percent(step + 7)
+                rules.extend([
+                    f'.head{step}{{animation:head{step} {duration:.3f}s step-end infinite}}',
+                    f'@keyframes head{step}{{0%,{tail_start}{{opacity:0}}{arrival}{{opacity:1}}}}',
+                    f'.tail{step}{{animation:tail{step} {duration:.3f}s step-end infinite}}',
+                    f'@keyframes tail{step}{{0%,{tail_end}{{opacity:0}}{tail_start}{{opacity:1}}}}',
+                ])
+                if level:
+                    rules.extend([
+                        f'.food{step}{{animation:food{step} {duration:.3f}s step-end infinite}}',
+                        f'@keyframes food{step}{{0%,100%{{opacity:1}}{arrival}{{opacity:0}}}}',
+                    ])
+
+                markup.extend([
+                    f'  <view id="{cell_id}" viewBox="{x} {y} 13 13"/>',
+                    f'  <g transform="translate({x} {y})">',
+                ])
+                if date_at_cell in days:
+                    markup.append(f'    <rect x="0" y="1" width="10" height="10" rx="2" fill="{BLUE[0]}"/>')
+                if level:
+                    markup.append(
+                        f'    <rect class="food{step}" x="0" y="1" width="10" height="10" rx="2" fill="{BLUE[level]}"/>'
+                    )
+                if offset == columns - 1 and row < 6:
+                    eyes = ((4, 8), (8, 8))
+                elif moving_left:
+                    eyes = ((3.5, 4), (3.5, 8))
+                else:
+                    eyes = ((8.5, 4), (8.5, 8))
+                markup.extend([
+                    f'    <rect class="tail{step}" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>',
+                    f'    <g class="head{step}" opacity="0">',
+                    '      <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>',
+                    *(f'      <circle cx="{eye_x}" cy="{eye_y}" r="1.25" fill="#f4f8ff"/>' for eye_x, eye_y in eyes),
+                    '    </g>',
+                    '  </g>',
+                ])
+        markup.extend(['  <style>@media(prefers-reduced-motion:no-preference){', *rules, '  }</style>', '</svg>', ''])
+        (sprite_dir / f'{start // SNAKE_COLUMNS_PER_IMAGE}.svg').write_text("\n".join(markup), encoding="utf-8")
+
+
 def render_inline_grid(days):
     first, last = min(days), max(days)
     sunday = first - timedelta(days=(first.weekday() + 1) % 7)
     columns = (last - sunday).days // 7 + 1
+    render_snake(days, sunday, columns)
     tile_width, tile_height, gutter = 13, 13, 33
     width = gutter + columns * tile_width
     svg_open = '<svg xmlns="http://www.w3.org/2000/svg"'
@@ -153,9 +222,9 @@ def render_inline_grid(days):
         encoding="utf-8",
     )
 
-    def image(name, width, height, alt="", title=""):
+    def image(name, width, height, alt="", title="", fragment=""):
         tooltip = f' title="{title}"' if title else ""
-        return f'<img src="./{TILE_DIR}/{name}.svg" width="{width}" height="{height}" align="middle" alt="{alt}"{tooltip}>'
+        return f'<img src="./{TILE_DIR}/{name}.svg{fragment}" width="{width}" height="{height}" align="middle" alt="{alt}"{tooltip}>'
 
     def details_link(content, identifier="daily-activity", label=""):
         aria = f' aria-label="{label}"' if label else ""
@@ -167,14 +236,15 @@ def render_inline_grid(days):
         cells = [details_link(image(label.lower() if label else "blank", gutter, tile_height, label or ""))]
         for column in range(columns):
             day = sunday + timedelta(days=7 * column + weekday)
+            sprite = f"snake/{column // SNAKE_COLUMNS_PER_IMAGE}"
+            fragment = f"#c{column}-r{weekday}"
             if day in days:
-                level, count = days[day]
+                _, count = days[day]
                 tooltip = f"{day.isoformat()} · 기여 {count:,}회"
-                phase = column * WAVE_PHASES // columns
-                cell = image(f"{level}-wave-{phase}", tile_width, tile_height, title=tooltip)
+                cell = image(sprite, tile_width, tile_height, title=tooltip, fragment=fragment)
                 cells.append(details_link(cell, f"activity-{day.isoformat()}", tooltip))
             else:
-                cells.append(details_link(image("blank", tile_width, tile_height)))
+                cells.append(details_link(image(sprite, tile_width, tile_height, fragment=fragment)))
         rows.append("".join(cells))
     footer = image("blank", width - 117, 13) + image("legend", 117, 13, "Less to more")
     rows.append(details_link(footer))
