@@ -4,7 +4,7 @@
 
 종이에 그린 한 장면에서 시작해, 책장을 넘기거나 화면을 누르면 무슨 일이 일어날지 상상합니다. 그래픽과 편집, 텍스타일을 바탕으로 화면의 흐름을 설계하고, 직접 써 보며 다듬습니다.
 
-[Notion ↗](https://www.notion.so/29953392dbc080ed8ec0ec1f2bc4394b?source=copy_link) · [Email ↗](mailto:rtd0203@gmail.com)
+**Contact me** · [Email ↗](mailto:rtd0203@gmail.com)
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typography/work-index-dark.png" /><img src="./assets/typography/work-index-light.png" width="148" alt="Work Index" /></picture></h2>
 
