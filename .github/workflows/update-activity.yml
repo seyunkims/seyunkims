@@ -1,0 +1,33 @@
+name: Update blue activity calendar
+
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity-calendar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Render the contribution calendar
+        run: python3 scripts/update_activity.py
+      - name: Publish changed activity
+        run: |
+          if git diff --quiet -- README.md assets/activity-log.svg; then
+            echo "Activity calendar is current."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md assets/activity-log.svg
+          git commit -m 'Refresh public contribution calendar'
+          git push origin HEAD:main
