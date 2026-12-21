@@ -1,31 +1,40 @@
-<div align= "center">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&color=auto&height=180&text=HELLO,%20I'm%20Seyun!&animation=fadeIn&fontColor=000000&fontSize=90" />
-    </div>
-    <div style="text-align: left;"> 
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🌟 프론트엔드 개발자(가 꿈) </h2>  
-    <div style="font-weight: 700; font-size: 15px; text-align: left; color: #282d33;"> 한국에서 프론트엔드 공부를 하고 있는 김세윤입니다🤓 </div> 
-    </div>
-    <div style="text-align: left;">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🛠️ Tech Stacks </h2> <br> 
-    <div style="margin: ; text-align: left;" "text-align: left;"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=CSS3&logoColor=white">
-          <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=Discord&logoColor=white">
-          <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=Figma&logoColor=white">
-          <img src="https://img.shields.io/badge/Github-181717?style=for-the-badge&logo=Github&logoColor=white">
-          <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=Notion&logoColor=white">
-          <br/><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=HTML5&logoColor=white">
-          <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=Bootstrap&logoColor=white">
-          </div>
-    </div>
-    <div style="text-align: left;">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🧑‍💻 Contact me </h2> <br> 
-    <div style="text-align: left;"> <a href=mailto:rtd0203@gmail.com> <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=Gmail&logoColor=white&link=mailto:rtd0203@gmail.com"> </a>
-         <a href=https://www.notion.so/29953392dbc080ed8ec0ec1f2bc4394b?source=copy_link> <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=Notion&logoColor=white&link=https://www.notion.so/29953392dbc080ed8ec0ec1f2bc4394b?source=copy_link"> </a>
-          </div>  <br> 
-    <div style="text-align: left;">  </div> 
-    </div>
-    <div style="text-align: left;"> 
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🏅 Stats </h2> <div style="text-align: left;"> <img src="https://github-readme-stats.vercel.app/api?username=seyunkims&bg_color=180,00000000,00000000&title_color=000000&text_color=000000"
-         />  </div> 
-    </div>
+<img src="./assets/profile-heading.png" width="100%" alt="Seyun Kim · UI &amp; UX Designer · Portfolio: Design OS" />
 
-[![Hits](https://hits.sh/github.com/seyunkims.svg?view=today-total&style=flat-square&color=000000&labelColor=000000)](https://hits.sh/github.com/seyunkims/)
+### 손으로 그리고, 코드로 움직입니다.
+
+종이에 그린 한 장면에서 시작해, 책장을 넘기거나 화면을 누르면 무슨 일이 일어날지 상상합니다. 그래픽과 편집, 텍스타일을 바탕으로 화면의 흐름을 설계하고, 직접 써 보며 다듬습니다.
+
+[Notion ↗](https://www.notion.so/29953392dbc080ed8ec0ec1f2bc4394b?source=copy_link) · [Email ↗](mailto:rtd0203@gmail.com)
+
+## Work *Index*
+
+| 분야 | 프로젝트 |
+| :--- | :--- |
+| **Product & UX** | **Folio Fair** · 일러스트페어 관람 동선을 포스터로 남기는 모바일 경험 |
+| **Web & Interaction** | **Rhythm Tile** · 타일로 만든 리듬을 음반 표지로 바꾸는 웹 스튜디오 |
+| **Graphic & Editorial** | **Local Issue** · 을지로 인쇄 골목을 읽고 걷는 디지털 매거진 |
+| **Pattern & Textile** | **Petaloom** · 손그림을 반복 무늬로 바꾸는 원단 패턴 편집기 |
+| **Development** | **Paper Room** · 종이를 펼치는 순서에 맞춰 구도를 제안하는 편집 도구 |
+
+## Tools *& Process*
+
+| 화면 설계 | 프로토타입 | 인터랙션 |
+| :--- | :--- | :--- |
+| Figma · 손그림 | HTML · CSS · JavaScript | Canvas · SVG · Web Audio |
+
+## On *GitHub*
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/seyunkims/3rd-ALYAC-market-team1"><img src="./assets/alyac-market.png" width="100%" alt="Alyac Market · 팀 프로젝트 · 모바일 SNS 오픈마켓의 프로필 화면 담당" /></a></td>
+    <td width="50%"><a href="https://github.com/seyunkims/memo_seyunkims"><img src="./assets/seyun-notepad.png" width="100%" alt="세윤이의 메모장 · 실시간 검색과 휴지통 복구 기능" /></a></td>
+  </tr>
+</table>
+
+## Activity *Log*
+
+**2,016 contributions** · 공개 기여 기록 · 2026-12-21 스냅샷
+
+<a href="https://github.com/seyunkims#user-activity-overview"><img src="./assets/activity-log.png" width="100%" alt="최근 1년간의 GitHub 공개 기여 기록을 파란색 농도로 표시한 달력" /></a>
+
+[GitHub 기여 기록 ↗](https://github.com/seyunkims#user-activity-overview)
