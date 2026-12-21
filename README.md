@@ -6,7 +6,7 @@
 
 [Notion ↗](https://www.notion.so/29953392dbc080ed8ec0ec1f2bc4394b?source=copy_link) · [Email ↗](mailto:rtd0203@gmail.com)
 
-## Work *Index*
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typography/work-index-dark.png" /><img src="./assets/typography/work-index-light.png" width="148" alt="Work Index" /></picture></h2>
 
 | 분야 | 프로젝트 |
 | :--- | :--- |
@@ -16,13 +16,13 @@
 | **Pattern & Textile** | **Petaloom** · 손그림을 반복 무늬로 바꾸는 원단 패턴 편집기 |
 | **Development** | **Paper Room** · 종이를 펼치는 순서에 맞춰 구도를 제안하는 편집 도구 |
 
-## Tools *& Process*
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typography/tools-process-dark.png" /><img src="./assets/typography/tools-process-light.png" width="193" alt="Tools &amp; Process" /></picture></h2>
 
 | 화면 설계 | 프로토타입 | 인터랙션 |
 | :--- | :--- | :--- |
 | Figma · 손그림 | HTML · CSS · JavaScript | Canvas · SVG · Web Audio |
 
-## On *GitHub*
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typography/on-github-dark.png" /><img src="./assets/typography/on-github-light.png" width="140" alt="On GitHub" /></picture></h2>
 
 <table>
   <tr>
@@ -31,7 +31,7 @@
   </tr>
 </table>
 
-## Activity *Log*
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typography/activity-log-dark.png" /><img src="./assets/typography/activity-log-light.png" width="148" alt="Activity Log" /></picture></h2>
 
 <!-- activity-stats:start -->
 **2,018 contributions** · 공개 기여 기록 · 2026-12-21 기준
