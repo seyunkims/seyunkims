@@ -79,7 +79,10 @@ def render_calendar(days):
         offset = (day - sunday).days
         week, weekday = divmod(offset, 7)
         x, y = left + week * step, top + weekday * step
-        lines.append(f'  <rect x="{x:.2f}" y="{y:.2f}" width="{tile:.2f}" height="{tile:.2f}" rx="2" fill="{BLUE[level]}"/>')
+        lines.append(
+            f'  <rect x="{x:.2f}" y="{y:.2f}" width="{tile:.2f}" height="{tile:.2f}" '
+            f'rx="2" fill="{BLUE[level]}"><title>{day.isoformat()}</title></rect>'
+        )
     lines += [
         '  <g fill="#565c65" font-family="system-ui, sans-serif" font-size="11">',
         '    <text x="668" y="155" text-anchor="end">Less</text>',

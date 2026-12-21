@@ -34,9 +34,10 @@
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typography/activity-log-dark.png" /><img src="./assets/typography/activity-log-light.png" width="148" alt="Activity Log" /></picture></h2>
 
 <!-- activity-stats:start -->
-**2,020 contributions in the last year**
+**2,019 contributions in the last year**
 <!-- activity-stats:end -->
 
-<a href="https://github.com/seyunkims#user-activity-overview"><img src="./assets/activity-log.svg" width="100%" alt="최근 1년간의 GitHub 공개 기여 기록을 파란색 농도로 표시한 달력" /></a>
+<a href="https://raw.githubusercontent.com/seyunkims/seyunkims/main/assets/activity-log.svg"><img src="./assets/activity-log.svg" width="100%" alt="최근 1년간의 공개 기여 달력. 클릭하면 각 칸의 날짜를 확인할 수 있는 그래프가 열립니다." /></a>
 
+[일별 날짜 보기 ↗](https://raw.githubusercontent.com/seyunkims/seyunkims/main/assets/activity-log.svg) ·
 [Learn how GitHub counts contributions ↗](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference)
