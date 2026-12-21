@@ -16,15 +16,23 @@ STATS_BLOCK = re.compile(
     re.DOTALL,
 )
 TOTAL = re.compile(r"([\d,]+)\s+contributions?\s+in the last year", re.IGNORECASE)
+DAY_COUNT = re.compile(r"^(No|[\d,]+)\s+contributions?\s+on\b", re.IGNORECASE)
 
 
 class ContributionGrid(HTMLParser):
     def __init__(self):
         super().__init__()
         self.days = {}
+        self.counts = {}
+        self.tooltip_for = None
+        self.tooltip_text = []
 
     def handle_starttag(self, tag, attrs):
         fields = dict(attrs)
+        if tag == "tool-tip" and fields.get("for", "").startswith("contribution-day-component-"):
+            self.tooltip_for = fields["for"]
+            self.tooltip_text = []
+            return
         if tag != "td" or "ContributionCalendar-day" not in fields.get("class", "").split():
             return
         if "data-date" not in fields:
@@ -33,7 +41,19 @@ class ContributionGrid(HTMLParser):
         level = int(fields["data-level"])
         if day in self.days or not 0 <= level < len(BLUE):
             raise ValueError(f"Unexpected GitHub contribution cell for {day}")
-        self.days[day] = level
+        self.days[day] = (level, fields["id"])
+
+    def handle_data(self, data):
+        if self.tooltip_for:
+            self.tooltip_text.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "tool-tip" and self.tooltip_for:
+            match = DAY_COUNT.match("".join(self.tooltip_text).strip())
+            if match:
+                value = match.group(1)
+                self.counts[self.tooltip_for] = 0 if value.lower() == "no" else int(value.replace(",", ""))
+            self.tooltip_for = None
 
 
 def read_calendar(source):
@@ -47,7 +67,12 @@ def read_calendar(source):
         or (days[-1] - days[0]).days != len(days) - 1
     ):
         raise ValueError("GitHub did not return a complete public contribution calendar")
-    return grid.days, int(total.group(1).replace(",", ""))
+    if any(cell_id not in grid.counts for _, cell_id in grid.days.values()):
+        raise ValueError("GitHub did not supply a contribution count for every day")
+    return {
+        day: (level, grid.counts[cell_id])
+        for day, (level, cell_id) in grid.days.items()
+    }, int(total.group(1).replace(",", ""))
 
 
 def render_calendar(days):
@@ -75,13 +100,13 @@ def render_calendar(days):
         y = top + weekday * step + tile / 2
         lines.append(f'    <text x="12" y="{y:.2f}" dominant-baseline="central">{label}</text>')
     lines.append('  </g>')
-    for day, level in sorted(days.items()):
+    for day, (level, count) in sorted(days.items()):
         offset = (day - sunday).days
         week, weekday = divmod(offset, 7)
         x, y = left + week * step, top + weekday * step
         lines.append(
             f'  <rect x="{x:.2f}" y="{y:.2f}" width="{tile:.2f}" height="{tile:.2f}" '
-            f'rx="2" fill="{BLUE[level]}"><title>{day.isoformat()}</title></rect>'
+            f'rx="2" fill="{BLUE[level]}"><title>{day.isoformat()} · 기여 {count:,}회</title></rect>'
         )
     lines += [
         '  <g fill="#565c65" font-family="system-ui, sans-serif" font-size="11">',
