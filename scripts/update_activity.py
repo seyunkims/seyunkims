@@ -2,6 +2,7 @@
 
 import argparse
 import re
+from calendar import month_abbr
 from datetime import date, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
@@ -53,33 +54,40 @@ def render_calendar(days):
     first, last = min(days), max(days)
     sunday = first - timedelta(days=(first.weekday() + 1) % 7)
     columns = (last - sunday).days // 7 + 1
+    left, top, width = 45, 30, 712
     gap = 3.1
-    tile = (749 - (columns - 1) * gap) / columns
+    tile = (width - (columns - 1) * gap) / columns
     step = tile + gap
     lines = [
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 771 169" width="771" height="169" role="img" aria-labelledby="title desc">',
         '  <title id="title">GitHub Activity Log</title>',
         f'  <desc id="desc">{first}부터 {last}까지의 공개 GitHub 기여 기록을 파란색 다섯 단계로 표시합니다.</desc>',
         '  <rect x=".5" y=".5" width="770" height="168" rx="5" fill="#fff" stroke="#dfe3ec"/>',
-        '  <g fill="#565c65" font-family="system-ui, sans-serif" font-size="10">',
+        '  <g fill="#565c65" font-family="system-ui, sans-serif" font-size="11">',
     ]
-    for week in (1, 10, 19, 28, 37, 46):
-        week_start = sunday + timedelta(weeks=week)
-        lines.append(f'    <text x="{11 + week * step:.2f}" y="20">{week_start.month}월</text>')
+    for day in sorted(days):
+        if day.day == 1:
+            week = (day - sunday).days // 7
+            if week <= columns - 3:
+                x = left + week * step
+                lines.append(f'    <text x="{x:.2f}" y="20">{month_abbr[day.month]}</text>')
+    for weekday, label in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
+        y = top + weekday * step + tile / 2
+        lines.append(f'    <text x="12" y="{y:.2f}" dominant-baseline="central">{label}</text>')
     lines.append('  </g>')
     for day, level in sorted(days.items()):
         offset = (day - sunday).days
         week, weekday = divmod(offset, 7)
-        x, y = 11 + week * step, 30 + weekday * step
+        x, y = left + week * step, top + weekday * step
         lines.append(f'  <rect x="{x:.2f}" y="{y:.2f}" width="{tile:.2f}" height="{tile:.2f}" rx="2" fill="{BLUE[level]}"/>')
     lines += [
         '  <g fill="#565c65" font-family="system-ui, sans-serif" font-size="11">',
-        '    <text x="674" y="155" text-anchor="end">적음</text>',
-        '    <text x="760" y="155" text-anchor="end">많음</text>',
+        '    <text x="668" y="155" text-anchor="end">Less</text>',
+        '    <text x="757" y="155" text-anchor="end">More</text>',
         '  </g>',
     ]
     for number, color in enumerate(BLUE):
-        lines.append(f'  <rect x="{678 + number * 11}" y="148" width="8" height="8" rx="2" fill="{color}"/>')
+        lines.append(f'  <rect x="{674 + number * 11}" y="148" width="8" height="8" rx="2" fill="{color}"/>')
     return "\n".join((*lines, "</svg>", ""))
 
 
@@ -98,7 +106,8 @@ def main():
     days, total = read_calendar(source)
     latest = max(days)
     readme = ROOT / "README.md"
-    summary = f"**{total:,} contributions** · 공개 기여 기록 · {latest} 기준"
+    noun = "contribution" if total == 1 else "contributions"
+    summary = f"**{total:,} {noun} in the last year**"
     updated_readme, matches = STATS_BLOCK.subn(summary, readme.read_text(encoding="utf-8"))
     if matches != 1:
         raise ValueError("Expected one activity statistics block in README.md")

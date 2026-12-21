@@ -34,9 +34,9 @@
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typography/activity-log-dark.png" /><img src="./assets/typography/activity-log-light.png" width="148" alt="Activity Log" /></picture></h2>
 
 <!-- activity-stats:start -->
-**2,018 contributions** · 공개 기여 기록 · 2026-12-21 기준
+**2,019 contributions in the last year**
 <!-- activity-stats:end -->
 
 <a href="https://github.com/seyunkims#user-activity-overview"><img src="./assets/activity-log.svg" width="100%" alt="최근 1년간의 GitHub 공개 기여 기록을 파란색 농도로 표시한 달력" /></a>
 
-[GitHub 기여 기록 ↗](https://github.com/seyunkims#user-activity-overview)
+[Learn how GitHub counts contributions ↗](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference)
