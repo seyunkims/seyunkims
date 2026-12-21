@@ -34,7 +34,7 @@
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typography/activity-log-dark.png" /><img src="./assets/typography/activity-log-light.png" width="148" alt="Activity Log" /></picture></h2>
 
 <!-- activity-stats:start -->
-**2,019 contributions in the last year**
+**2,020 contributions in the last year**
 <!-- activity-stats:end -->
 
 <a href="https://github.com/seyunkims#user-activity-overview"><img src="./assets/activity-log.svg" width="100%" alt="최근 1년간의 GitHub 공개 기여 기록을 파란색 농도로 표시한 달력" /></a>
