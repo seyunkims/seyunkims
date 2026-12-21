@@ -15,8 +15,15 @@ STATS_BLOCK = re.compile(
     r"(?<=<!-- activity-stats:start -->\n).*?(?=\n<!-- activity-stats:end -->)",
     re.DOTALL,
 )
+INLINE_BLOCK = re.compile(
+    r"(?<=<!-- activity-grid:start -->\n).*?(?=\n<!-- activity-grid:end -->)",
+    re.DOTALL,
+)
 TOTAL = re.compile(r"([\d,]+)\s+contributions?\s+in the last year", re.IGNORECASE)
 DAY_COUNT = re.compile(r"^(No|[\d,]+)\s+contributions?\s+on\b", re.IGNORECASE)
+TILE_DIR = "assets/activity-tiles"
+DETAIL_URL = "https://raw.githubusercontent.com/seyunkims/seyunkims/refs/heads/main/assets/activity-log.svg"
+WEEKDAY_LABELS = {1: "Mon", 3: "Wed", 5: "Fri"}
 
 
 class ContributionGrid(HTMLParser):
@@ -119,6 +126,55 @@ def render_calendar(days):
     return "\n".join((*lines, "</svg>", ""))
 
 
+def render_inline_grid(days):
+    first, last = min(days), max(days)
+    sunday = first - timedelta(days=(first.weekday() + 1) % 7)
+    columns = (last - sunday).days // 7 + 1
+    tile_width, tile_height, gutter = 13, 15, 33
+    width = gutter + columns * tile_width
+    svg_open = '<svg xmlns="http://www.w3.org/2000/svg"'
+    labels_style = (
+        '<style>text{fill:#565c65;font:11px system-ui,sans-serif}'
+        '@media(prefers-color-scheme:dark){text{fill:#a6b0c0}}</style>'
+    )
+
+    months = []
+    for day in sorted(days):
+        column = (day - sunday).days // 7
+        if day.day == 1 and column <= columns - 3:
+            x = gutter + column * tile_width
+            months.append(f'<text x="{x}" y="12">{month_abbr[day.month]}</text>')
+    (ROOT / TILE_DIR / "months.svg").write_text(
+        f'{svg_open} width="{width}" height="15">{labels_style}{"".join(months)}</svg>\n',
+        encoding="utf-8",
+    )
+
+    def image(name, width, height, alt="", title=""):
+        tooltip = f' title="{title}"' if title else ""
+        return f'<img src="./{TILE_DIR}/{name}.svg" width="{width}" height="{height}" alt="{alt}"{tooltip}>'
+
+    rows = [image("months", width, 15, "Months")]
+    for weekday in range(7):
+        label = WEEKDAY_LABELS.get(weekday)
+        cells = [image(label.lower() if label else "blank", gutter, tile_height, label or "")]
+        for column in range(columns):
+            day = sunday + timedelta(days=7 * column + weekday)
+            if day in days:
+                level, count = days[day]
+                tooltip = f"{day.isoformat()} · 기여 {count:,}회"
+                cells.append(image(str(level), tile_width, tile_height, title=tooltip))
+            else:
+                cells.append(image("blank", tile_width, tile_height))
+        rows.append("".join(cells))
+    footer = image("blank", width - 117, 15) + image("legend", 117, 15, "Less to more")
+    rows.append(footer)
+    return (
+        f'<pre><a href="{DETAIL_URL}" aria-label="일별 기여 기록 보기">'
+        + "\n".join(rows)
+        + '</a></pre>'
+    )
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", type=Path, help="Render from a saved public GitHub response.")
@@ -141,6 +197,10 @@ def main():
         raise ValueError("Expected one activity statistics block in README.md")
 
     image = render_calendar(days)
+    grid = render_inline_grid(days)
+    updated_readme, matches = INLINE_BLOCK.subn(lambda _: grid, updated_readme)
+    if matches != 1:
+        raise ValueError("Expected one inline activity grid block in README.md")
     (ROOT / "assets" / "activity-log.svg").write_text(image, encoding="utf-8")
     readme.write_text(updated_readme, encoding="utf-8")
     print(f"Rendered {len(days)} days through {latest} ({total:,} contributions)")

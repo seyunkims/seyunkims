@@ -22,12 +22,12 @@ jobs:
         run: python3 scripts/update_activity.py
       - name: Publish changed activity
         run: |
-          if git diff --quiet -- README.md assets/activity-log.svg; then
+          if git diff --quiet -- README.md assets/activity-log.svg assets/activity-tiles/months.svg; then
             echo "Activity calendar is current."
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- README.md assets/activity-log.svg
+          git add -- README.md assets/activity-log.svg assets/activity-tiles/months.svg
           git commit -m 'Refresh public contribution calendar'
           git push origin HEAD:main
