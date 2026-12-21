@@ -19,10 +19,13 @@ INLINE_BLOCK = re.compile(
     r"(?<=<!-- activity-grid:start -->\n).*?(?=\n<!-- activity-grid:end -->)",
     re.DOTALL,
 )
+DETAILS_BLOCK = re.compile(
+    r"(?<=<!-- activity-details:start -->\n).*?(?=\n<!-- activity-details:end -->)",
+    re.DOTALL,
+)
 TOTAL = re.compile(r"([\d,]+)\s+contributions?\s+in the last year", re.IGNORECASE)
 DAY_COUNT = re.compile(r"^(No|[\d,]+)\s+contributions?\s+on\b", re.IGNORECASE)
 TILE_DIR = "assets/activity-tiles"
-DETAIL_URL = "https://raw.githubusercontent.com/seyunkims/seyunkims/refs/heads/main/assets/activity-log.svg"
 WEEKDAY_LABELS = {1: "Mon", 3: "Wed", 5: "Fri"}
 
 
@@ -130,7 +133,7 @@ def render_inline_grid(days):
     first, last = min(days), max(days)
     sunday = first - timedelta(days=(first.weekday() + 1) % 7)
     columns = (last - sunday).days // 7 + 1
-    tile_width, tile_height, gutter = 13, 15, 33
+    tile_width, tile_height, gutter = 13, 13, 33
     width = gutter + columns * tile_width
     svg_open = '<svg xmlns="http://www.w3.org/2000/svg"'
     labels_style = (
@@ -143,36 +146,53 @@ def render_inline_grid(days):
         column = (day - sunday).days // 7
         if day.day == 1 and column <= columns - 3:
             x = gutter + column * tile_width
-            months.append(f'<text x="{x}" y="12">{month_abbr[day.month]}</text>')
+            months.append(f'<text x="{x}" y="11">{month_abbr[day.month]}</text>')
     (ROOT / TILE_DIR / "months.svg").write_text(
-        f'{svg_open} width="{width}" height="15">{labels_style}{"".join(months)}</svg>\n',
+        f'{svg_open} width="{width}" height="13">{labels_style}{"".join(months)}</svg>\n',
         encoding="utf-8",
     )
 
     def image(name, width, height, alt="", title=""):
         tooltip = f' title="{title}"' if title else ""
-        return f'<img src="./{TILE_DIR}/{name}.svg" width="{width}" height="{height}" alt="{alt}"{tooltip}>'
+        return f'<img src="./{TILE_DIR}/{name}.svg" width="{width}" height="{height}" align="middle" alt="{alt}"{tooltip}>'
 
-    rows = [image("months", width, 15, "Months")]
+    def details_link(content, identifier="daily-activity", label=""):
+        aria = f' aria-label="{label}"' if label else ""
+        return f'<a href="#user-content-{identifier}" tabindex="-1"{aria}>{content}</a>'
+
+    rows = [details_link(image("months", width, 13, "Months"))]
     for weekday in range(7):
         label = WEEKDAY_LABELS.get(weekday)
-        cells = [image(label.lower() if label else "blank", gutter, tile_height, label or "")]
+        cells = [details_link(image(label.lower() if label else "blank", gutter, tile_height, label or ""))]
         for column in range(columns):
             day = sunday + timedelta(days=7 * column + weekday)
             if day in days:
                 level, count = days[day]
                 tooltip = f"{day.isoformat()} · 기여 {count:,}회"
-                cells.append(image(str(level), tile_width, tile_height, title=tooltip))
+                cell = image(str(level), tile_width, tile_height, title=tooltip)
+                cells.append(details_link(cell, f"activity-{day.isoformat()}", tooltip))
             else:
-                cells.append(image("blank", tile_width, tile_height))
+                cells.append(details_link(image("blank", tile_width, tile_height)))
         rows.append("".join(cells))
-    footer = image("blank", width - 117, 15) + image("legend", 117, 15, "Less to more")
-    rows.append(footer)
-    return (
-        f'<pre><a href="{DETAIL_URL}" aria-label="일별 기여 기록 보기">'
-        + "\n".join(rows)
-        + '</a></pre>'
-    )
+    footer = image("blank", width - 117, 13) + image("legend", 117, 13, "Less to more")
+    rows.append(details_link(footer))
+    content = "\n".join(f"<div>{row}</div>" for row in rows)
+    return f'<table><tr><td nowrap><sub>\n{content}\n</sub></td></tr></table>'
+
+
+def render_daily_details(days):
+    months = {}
+    for day, (_, count) in sorted(days.items(), reverse=True):
+        months.setdefault(day.strftime("%Y-%m"), []).append((day, count))
+    lines = ['<details><summary id="daily-activity">일별 기여 기록</summary>']
+    for month, records in months.items():
+        year, number = month.split("-")
+        lines.append(f'<details name="activity-month"><summary>{year}년 {int(number)}월</summary><ul>')
+        for day, count in records:
+            lines.append(f'<li id="activity-{day.isoformat()}">{day.isoformat()} · 기여 {count:,}회</li>')
+        lines.append("</ul></details>")
+    lines.append("</details>")
+    return "\n".join(lines)
 
 
 def main():
@@ -201,6 +221,9 @@ def main():
     updated_readme, matches = INLINE_BLOCK.subn(lambda _: grid, updated_readme)
     if matches != 1:
         raise ValueError("Expected one inline activity grid block in README.md")
+    updated_readme, matches = DETAILS_BLOCK.subn(lambda _: render_daily_details(days), updated_readme)
+    if matches != 1:
+        raise ValueError("Expected one daily activity details block in README.md")
     (ROOT / "assets" / "activity-log.svg").write_text(image, encoding="utf-8")
     readme.write_text(updated_readme, encoding="utf-8")
     print(f"Rendered {len(days)} days through {latest} ({total:,} contributions)")
