@@ -27,6 +27,7 @@ TOTAL = re.compile(r"([\d,]+)\s+contributions?\s+in the last year", re.IGNORECAS
 DAY_COUNT = re.compile(r"^(No|[\d,]+)\s+contributions?\s+on\b", re.IGNORECASE)
 TILE_DIR = "assets/activity-tiles"
 WEEKDAY_LABELS = {1: "Mon", 3: "Wed", 5: "Fri"}
+WAVE_PHASES = 8
 
 
 class ContributionGrid(HTMLParser):
@@ -169,7 +170,8 @@ def render_inline_grid(days):
             if day in days:
                 level, count = days[day]
                 tooltip = f"{day.isoformat()} · 기여 {count:,}회"
-                cell = image(str(level), tile_width, tile_height, title=tooltip)
+                phase = column * WAVE_PHASES // columns
+                cell = image(f"{level}-wave-{phase}", tile_width, tile_height, title=tooltip)
                 cells.append(details_link(cell, f"activity-{day.isoformat()}", tooltip))
             else:
                 cells.append(details_link(image("blank", tile_width, tile_height)))

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 13 13">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .tile { animation: wave 4.2s ease-in-out infinite; }
+      .glint { animation: shimmer 4.2s ease-in-out infinite; }
+    }
+    @keyframes wave {
+      21%, 42%, 100% { fill: #94a9fa; }
+      28% { fill: #7693ff; }
+    }
+    @keyframes shimmer {
+      21%, 42%, 100% { opacity: 0; }
+      28% { opacity: 0.9; }
+      33% { opacity: .16; }
+    }
+  </style>
+  <rect class="tile" x="0" y="1" width="10" height="10" rx="2" fill="#94a9fa"/>
+  <path class="glint" d="M2.5 3.5h5M7.5 3.5v2.2" fill="none" stroke="#eef4ff" stroke-width="1.1" stroke-linecap="round" opacity="0"/>
+</svg>
