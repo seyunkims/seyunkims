@@ -1,18 +1,12 @@
-<table>
-<tr>
-<td width="70%" valign="middle">
 <img src="./assets/profile-heading.png" width="100%" alt="Seyun Kim · UI &amp; UX Designer · Portfolio: Design OS" />
 
-<h3>손으로 그리고, 코드로 움직입니다.</h3>
-<p>종이에 그린 한 장면에서 시작해, 책장을 넘기거나 화면을 누르면 무슨 일이 일어날지 상상합니다. 그래픽과 편집, 텍스타일을 바탕으로 화면의 흐름을 설계하고, 직접 써 보며 다듬습니다.</p>
-<p><strong>Contact me</strong> · <a href="mailto:rtd0203@gmail.com">Email ↗</a></p>
-</td>
-<td width="30%" align="center" valign="middle">
-<img src="./assets/ruby-avatar.gif" width="190" alt="노트북을 들고 있는 루비" />
-</td>
-    </tr>
-  </table>
+### 손으로 그리고, 코드로 움직입니다.
 
+종이에 그린 한 장면에서 시작해, 책장을 넘기거나 화면을 누르면 무슨 일이 일어날지 상상합니다. 그래픽과 편집, 텍스타일을 바탕으로 화면의 흐름을 설계하고, 직접 써 보며 다듬습니다.
+
+**Contact me** · [Email ↗](mailto:rtd0203@gmail.com)
+
+<img align="right" width="210" src="./assets/ruby-fullbody.gif" alt="노트북을 들고 있는 루비" />
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typography/work-index-dark.png" /><img src="./assets/typography/work-index-light.png" width="148" alt="Work Index" /></picture></h2>
 
 | 분야 | 프로젝트 |
