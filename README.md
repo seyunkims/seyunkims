@@ -6,8 +6,10 @@
 
 **Contact me** · [Email ↗](mailto:rtd0203@gmail.com)
 
-<img align="right" width="210" src="./assets/ruby-fullbody.gif" alt="노트북을 들고 있는 루비" />
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typography/work-index-dark.png" /><img src="./assets/typography/work-index-light.png" width="148" alt="Work Index" /></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typography/work-index-dark.png" /><img src="./assets/typography/work-index-light.png" width="148" alt="Work Index" /></picture>
+</h2>
+
+<img align="right" width="180" src="./assets/ruby-fullbody-transparent.gif" alt="노트북을 들고 있는 루비" />
 
 | 분야 | 프로젝트 |
 | :--- | :--- |
