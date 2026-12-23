@@ -5,6 +5,7 @@
 종이에 그린 한 장면에서 시작해, 책장을 넘기거나 화면을 누르면 무슨 일이 일어날지 상상합니다. 그래픽과 편집, 텍스타일을 바탕으로 화면의 흐름을 설계하고, 직접 써 보며 다듬습니다.
 
 **Contact me** · [Email ↗](mailto:rtd0203@gmail.com)
+<p align="center"><img src="./assets/ruby-avatar-working.gif" width="200" alt="노트북으로 작업하는 루비" /></p>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typography/work-index-dark.png" /><img src="./assets/typography/work-index-light.png" width="148" alt="Work Index" /></picture></h2>
 
