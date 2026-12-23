@@ -1,4 +1,4 @@
-<img src="./assets/profile-hero-sky.png" width="100%" alt="Seyun Kim · UI & UX Designer · Portfolio: Design OS" />
+<img src="./assets/profile-heading.png" width="100%" alt="Seyun Kim · UI & UX Designer · Portfolio: Design OS" />
 
 ### 손으로 그리고, 코드로 움직입니다.
 
