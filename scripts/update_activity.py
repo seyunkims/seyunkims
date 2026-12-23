@@ -74,7 +74,7 @@ def read_calendar(source):
     days = sorted(grid.days)
     if (
         total is None
-        or not 364 <= len(days) <= 367
+        or not 364 <= len(days) <= 371
         or (days[-1] - days[0]).days != len(days) - 1
     ):
         raise ValueError("GitHub did not return a complete public contribution calendar")
