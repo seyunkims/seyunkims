@@ -45,6 +45,7 @@
   </g>
   <view id="c52-r4" viewBox="0 52 13 13"/>
   <g transform="translate(0 52)">
+    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
     <rect class="tail212" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head212" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
