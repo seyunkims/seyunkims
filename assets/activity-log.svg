@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 771 169" width="771" height="169" role="img" aria-labelledby="title desc">
   <title id="title">GitHub Activity Log</title>
-  <desc id="desc">2025-12-21부터 2026-12-25까지의 공개 GitHub 기여 기록을 파란색 다섯 단계로 표시합니다.</desc>
+  <desc id="desc">2025-12-21부터 2026-12-26까지의 공개 GitHub 기여 기록을 파란색 다섯 단계로 표시합니다.</desc>
   <rect x=".5" y=".5" width="770" height="168" rx="5" fill="#fff" stroke="#dfe3ec"/>
   <g fill="#565c65" font-family="system-ui, sans-serif" font-size="11">
     <text x="58.49" y="20">Jan</text>
@@ -389,6 +389,7 @@
   <rect x="746.61" y="70.48" width="10.39" height="10.39" rx="2" fill="#cdd8ff"><title>2026-12-23 · 기여 19회</title></rect>
   <rect x="746.61" y="83.97" width="10.39" height="10.39" rx="2" fill="#cdd8ff"><title>2026-12-24 · 기여 23회</title></rect>
   <rect x="746.61" y="97.46" width="10.39" height="10.39" rx="2" fill="#edf0f7"><title>2026-12-25 · 기여 0회</title></rect>
+  <rect x="746.61" y="110.95" width="10.39" height="10.39" rx="2" fill="#edf0f7"><title>2026-12-26 · 기여 0회</title></rect>
   <g fill="#565c65" font-family="system-ui, sans-serif" font-size="11">
     <text x="668" y="155" text-anchor="end">Less</text>
     <text x="757" y="155" text-anchor="end">More</text>
