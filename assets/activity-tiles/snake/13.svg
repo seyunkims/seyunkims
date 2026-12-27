@@ -12,8 +12,6 @@
   </g>
   <view id="c52-r1" viewBox="0 13 13 13"/>
   <g transform="translate(0 13)">
-    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
-    <rect class="food105" x="0" y="1" width="10" height="10" rx="2" fill="#243ca9"/>
     <rect class="tail105" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head105" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
@@ -23,8 +21,6 @@
   </g>
   <view id="c52-r2" viewBox="0 26 13 13"/>
   <g transform="translate(0 26)">
-    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
-    <rect class="food106" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
     <rect class="tail106" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head106" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
@@ -34,8 +30,6 @@
   </g>
   <view id="c52-r3" viewBox="0 39 13 13"/>
   <g transform="translate(0 39)">
-    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
-    <rect class="food211" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
     <rect class="tail211" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head211" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
@@ -45,8 +39,6 @@
   </g>
   <view id="c52-r4" viewBox="0 52 13 13"/>
   <g transform="translate(0 52)">
-    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
-    <rect class="food212" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
     <rect class="tail212" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head212" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
@@ -56,7 +48,6 @@
   </g>
   <view id="c52-r5" viewBox="0 65 13 13"/>
   <g transform="translate(0 65)">
-    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
     <rect class="tail317" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head317" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
@@ -66,7 +57,6 @@
   </g>
   <view id="c52-r6" viewBox="0 78 13 13"/>
   <g transform="translate(0 78)">
-    <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
     <rect class="tail318" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head318" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
@@ -83,26 +73,18 @@
 @keyframes head105{0%,28.2320%{opacity:0}27.9903%{opacity:1}}
 .tail105{animation:tail105 24.830s step-end infinite}
 @keyframes tail105{0%,29.6818%{opacity:0}28.2320%{opacity:1}}
-.food105{animation:food105 24.830s step-end infinite}
-@keyframes food105{0%,100%{opacity:1}27.9903%{opacity:0}}
 .head106{animation:head106 24.830s step-end infinite}
 @keyframes head106{0%,28.4736%{opacity:0}28.2320%{opacity:1}}
 .tail106{animation:tail106 24.830s step-end infinite}
 @keyframes tail106{0%,29.9235%{opacity:0}28.4736%{opacity:1}}
-.food106{animation:food106 24.830s step-end infinite}
-@keyframes food106{0%,100%{opacity:1}28.2320%{opacity:0}}
 .head211{animation:head211 24.830s step-end infinite}
 @keyframes head211{0%,53.8462%{opacity:0}53.6045%{opacity:1}}
 .tail211{animation:tail211 24.830s step-end infinite}
 @keyframes tail211{0%,55.2960%{opacity:0}53.8462%{opacity:1}}
-.food211{animation:food211 24.830s step-end infinite}
-@keyframes food211{0%,100%{opacity:1}53.6045%{opacity:0}}
 .head212{animation:head212 24.830s step-end infinite}
 @keyframes head212{0%,54.0878%{opacity:0}53.8462%{opacity:1}}
 .tail212{animation:tail212 24.830s step-end infinite}
 @keyframes tail212{0%,55.5377%{opacity:0}54.0878%{opacity:1}}
-.food212{animation:food212 24.830s step-end infinite}
-@keyframes food212{0%,100%{opacity:1}53.8462%{opacity:0}}
 .head317{animation:head317 24.830s step-end infinite}
 @keyframes head317{0%,79.4603%{opacity:0}79.2187%{opacity:1}}
 .tail317{animation:tail317 24.830s step-end infinite}

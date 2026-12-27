@@ -13,7 +13,6 @@
   <view id="c12-r1" viewBox="0 13 13 13"/>
   <g transform="translate(0 13)">
     <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
-    <rect class="food65" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
     <rect class="tail65" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head65" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
@@ -290,8 +289,6 @@
 @keyframes head65{0%,18.5663%{opacity:0}18.3246%{opacity:1}}
 .tail65{animation:tail65 24.830s step-end infinite}
 @keyframes tail65{0%,20.0161%{opacity:0}18.5663%{opacity:1}}
-.food65{animation:food65 24.830s step-end infinite}
-@keyframes food65{0%,100%{opacity:1}18.3246%{opacity:0}}
 .head146{animation:head146 24.830s step-end infinite}
 @keyframes head146{0%,38.1393%{opacity:0}37.8977%{opacity:1}}
 .tail146{animation:tail146 24.830s step-end infinite}
