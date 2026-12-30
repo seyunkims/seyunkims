@@ -124,7 +124,7 @@
   <view id="c41-r5" viewBox="13 65 13 13"/>
   <g transform="translate(13 65)">
     <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
-    <rect class="food306" x="0" y="1" width="10" height="10" rx="2" fill="#94a9fa"/>
+    <rect class="food306" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
     <rect class="tail306" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head306" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
@@ -166,7 +166,7 @@
   <view id="c42-r2" viewBox="26 26 13 13"/>
   <g transform="translate(26 26)">
     <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
-    <rect class="food116" x="0" y="1" width="10" height="10" rx="2" fill="#94a9fa"/>
+    <rect class="food116" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
     <rect class="tail116" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head116" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
@@ -188,7 +188,7 @@
   <view id="c42-r4" viewBox="26 52 13 13"/>
   <g transform="translate(26 52)">
     <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
-    <rect class="food222" x="0" y="1" width="10" height="10" rx="2" fill="#94a9fa"/>
+    <rect class="food222" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
     <rect class="tail222" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head222" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
@@ -252,7 +252,7 @@
   <view id="c43-r3" viewBox="39 39 13 13"/>
   <g transform="translate(39 39)">
     <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
-    <rect class="food202" x="0" y="1" width="10" height="10" rx="2" fill="#516ce2"/>
+    <rect class="food202" x="0" y="1" width="10" height="10" rx="2" fill="#94a9fa"/>
     <rect class="tail202" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head202" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>

@@ -35,7 +35,7 @@
   <view id="c48-r3" viewBox="0 39 13 13"/>
   <g transform="translate(0 39)">
     <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
-    <rect class="food207" x="0" y="1" width="10" height="10" rx="2" fill="#94a9fa"/>
+    <rect class="food207" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
     <rect class="tail207" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head207" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
@@ -88,7 +88,7 @@
   <view id="c49-r1" viewBox="13 13 13 13"/>
   <g transform="translate(13 13)">
     <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
-    <rect class="food102" x="0" y="1" width="10" height="10" rx="2" fill="#94a9fa"/>
+    <rect class="food102" x="0" y="1" width="10" height="10" rx="2" fill="#cdd8ff"/>
     <rect class="tail102" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head102" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
@@ -120,7 +120,7 @@
   <view id="c49-r4" viewBox="13 52 13 13"/>
   <g transform="translate(13 52)">
     <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
-    <rect class="food215" x="0" y="1" width="10" height="10" rx="2" fill="#516ce2"/>
+    <rect class="food215" x="0" y="1" width="10" height="10" rx="2" fill="#94a9fa"/>
     <rect class="tail215" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head215" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
@@ -162,7 +162,7 @@
   <view id="c50-r1" viewBox="26 13 13 13"/>
   <g transform="translate(26 13)">
     <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
-    <rect class="food103" x="0" y="1" width="10" height="10" rx="2" fill="#516ce2"/>
+    <rect class="food103" x="0" y="1" width="10" height="10" rx="2" fill="#94a9fa"/>
     <rect class="tail103" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head103" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
@@ -236,7 +236,7 @@
   <view id="c51-r1" viewBox="39 13 13 13"/>
   <g transform="translate(39 13)">
     <rect x="0" y="1" width="10" height="10" rx="2" fill="#edf0f7"/>
-    <rect class="food104" x="0" y="1" width="10" height="10" rx="2" fill="#243ca9"/>
+    <rect class="food104" x="0" y="1" width="10" height="10" rx="2" fill="#516ce2"/>
     <rect class="tail104" x="0" y="1" width="13" height="11" rx="3" fill="#365ee7" opacity="0"/>
     <g class="head104" opacity="0">
       <rect x=".5" y=".5" width="12" height="12" rx="3.5" fill="#163bbf"/>
