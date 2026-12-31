@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 771 169" width="771" height="169" role="img" aria-labelledby="title desc">
   <title id="title">GitHub Activity Log</title>
-  <desc id="desc">2025-12-28부터 2026-12-30까지의 공개 GitHub 기여 기록을 파란색 다섯 단계로 표시합니다.</desc>
+  <desc id="desc">2025-12-28부터 2026-12-31까지의 공개 GitHub 기여 기록을 파란색 다섯 단계로 표시합니다.</desc>
   <rect x=".5" y=".5" width="770" height="168" rx="5" fill="#fff" stroke="#dfe3ec"/>
   <g fill="#565c65" font-family="system-ui, sans-serif" font-size="11">
     <text x="45.00" y="20">Jan</text>
@@ -364,15 +364,15 @@
   <rect x="692.64" y="110.95" width="10.39" height="10.39" rx="2" fill="#edf0f7"><title>2026-12-05 · 기여 0회</title></rect>
   <rect x="706.13" y="30.00" width="10.39" height="10.39" rx="2" fill="#edf0f7"><title>2026-12-06 · 기여 0회</title></rect>
   <rect x="706.13" y="43.49" width="10.39" height="10.39" rx="2" fill="#cdd8ff"><title>2026-12-07 · 기여 36회</title></rect>
-  <rect x="706.13" y="56.98" width="10.39" height="10.39" rx="2" fill="#94a9fa"><title>2026-12-08 · 기여 46회</title></rect>
+  <rect x="706.13" y="56.98" width="10.39" height="10.39" rx="2" fill="#cdd8ff"><title>2026-12-08 · 기여 46회</title></rect>
   <rect x="706.13" y="70.48" width="10.39" height="10.39" rx="2" fill="#edf0f7"><title>2026-12-09 · 기여 0회</title></rect>
   <rect x="706.13" y="83.97" width="10.39" height="10.39" rx="2" fill="#94a9fa"><title>2026-12-10 · 기여 84회</title></rect>
-  <rect x="706.13" y="97.46" width="10.39" height="10.39" rx="2" fill="#94a9fa"><title>2026-12-11 · 기여 46회</title></rect>
+  <rect x="706.13" y="97.46" width="10.39" height="10.39" rx="2" fill="#cdd8ff"><title>2026-12-11 · 기여 46회</title></rect>
   <rect x="706.13" y="110.95" width="10.39" height="10.39" rx="2" fill="#edf0f7"><title>2026-12-12 · 기여 0회</title></rect>
   <rect x="719.62" y="30.00" width="10.39" height="10.39" rx="2" fill="#edf0f7"><title>2026-12-13 · 기여 0회</title></rect>
   <rect x="719.62" y="43.49" width="10.39" height="10.39" rx="2" fill="#94a9fa"><title>2026-12-14 · 기여 68회</title></rect>
   <rect x="719.62" y="56.98" width="10.39" height="10.39" rx="2" fill="#cdd8ff"><title>2026-12-15 · 기여 22회</title></rect>
-  <rect x="719.62" y="70.48" width="10.39" height="10.39" rx="2" fill="#516ce2"><title>2026-12-16 · 기여 90회</title></rect>
+  <rect x="719.62" y="70.48" width="10.39" height="10.39" rx="2" fill="#94a9fa"><title>2026-12-16 · 기여 90회</title></rect>
   <rect x="719.62" y="83.97" width="10.39" height="10.39" rx="2" fill="#94a9fa"><title>2026-12-17 · 기여 59회</title></rect>
   <rect x="719.62" y="97.46" width="10.39" height="10.39" rx="2" fill="#edf0f7"><title>2026-12-18 · 기여 0회</title></rect>
   <rect x="719.62" y="110.95" width="10.39" height="10.39" rx="2" fill="#edf0f7"><title>2026-12-19 · 기여 0회</title></rect>
@@ -384,9 +384,10 @@
   <rect x="733.12" y="97.46" width="10.39" height="10.39" rx="2" fill="#edf0f7"><title>2026-12-25 · 기여 0회</title></rect>
   <rect x="733.12" y="110.95" width="10.39" height="10.39" rx="2" fill="#edf0f7"><title>2026-12-26 · 기여 0회</title></rect>
   <rect x="746.61" y="30.00" width="10.39" height="10.39" rx="2" fill="#edf0f7"><title>2026-12-27 · 기여 0회</title></rect>
-  <rect x="746.61" y="43.49" width="10.39" height="10.39" rx="2" fill="#cdd8ff"><title>2026-12-28 · 기여 24회</title></rect>
-  <rect x="746.61" y="56.98" width="10.39" height="10.39" rx="2" fill="#516ce2"><title>2026-12-29 · 기여 101회</title></rect>
-  <rect x="746.61" y="70.48" width="10.39" height="10.39" rx="2" fill="#243ca9"><title>2026-12-30 · 기여 179회</title></rect>
+  <rect x="746.61" y="43.49" width="10.39" height="10.39" rx="2" fill="#cdd8ff"><title>2026-12-28 · 기여 26회</title></rect>
+  <rect x="746.61" y="56.98" width="10.39" height="10.39" rx="2" fill="#516ce2"><title>2026-12-29 · 기여 104회</title></rect>
+  <rect x="746.61" y="70.48" width="10.39" height="10.39" rx="2" fill="#243ca9"><title>2026-12-30 · 기여 190회</title></rect>
+  <rect x="746.61" y="83.97" width="10.39" height="10.39" rx="2" fill="#cdd8ff"><title>2026-12-31 · 기여 14회</title></rect>
   <g fill="#565c65" font-family="system-ui, sans-serif" font-size="11">
     <text x="668" y="155" text-anchor="end">Less</text>
     <text x="757" y="155" text-anchor="end">More</text>
